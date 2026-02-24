@@ -1,1 +1,2 @@
 Esto es un archivo inicial.
+esta linea es realizada por el colaborador agregado al repo.
